@@ -1,0 +1,37 @@
+{
+  "projects": [
+    {
+      "title": "Resume Classification",
+      "description": "This project helps in automatically detecting resumes from a set of documents using machine learning and deploying it as a simple web app.",
+      "category": "ML+NLP",
+      "tags": ["Python", "XGBoost", "NLP", "MLOps"],
+      "image": "assets/Resume.png",
+      "links": {"code": "https://github.com/Adarsh3313/resume-classifier", "demo": "https://resume-classifier-snrum3xgu893j9qhdtq4jd.streamlit.app/"}
+    },
+    {
+      "title": "Medical Insurrance Regression",
+      "description": "Built a predictive model to estimate medical insurance charges based on patient demographics and health-related features.",
+      "category": "nlp",
+      "tags": [ "Healthcare Analytics","HuggingFace", "FastAPI"],
+      "image": "assets/Medical.png",
+      "links": {"code": "https://github.com/Adarsh3313/Medical-Insurance", "demo": "https://medical-insurance-m6hvh8jqhfgqc7nofuuq4c.streamlit.app/"}
+    },
+    {
+      "title": "End-To-End Prediction",
+      "description": "It is the complete process where raw data is taken as input and directly converted into predictions through a single automated pipeline.",
+      "category": "cv",
+      "tags": ["YOLOv8", "PyTorch", "Triton"],
+      "image": "assets/End.png",
+      "links": {"code": "https://github.com/yourname/defect-cv", "demo": "https://churn-prediction-zneappbxbpmjvsfgnrh8jcw.streamlit.app/"}
+    },
+    {
+      "title": "Customer Segmentation",
+      "description": "Customer segmentation is the process of dividing a customer base into groups of individuals that have similar characteristics.",
+      "category": "analytics",
+      "tags": ["PyMC", "Bayesian", "Time Series", "Customer Segmentation" ,"Clustering"],
+      "image": "assets/Customer.png",
+      "links": {"code": "https://github.com/yourname/mmm-pymc", "demo": "https://customer-segmentation-glufpy6nqkx5oppkipbpr5.streamlit.app/"}
+    }
+  ]
+}
+
